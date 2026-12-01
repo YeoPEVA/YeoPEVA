@@ -20,12 +20,6 @@ Here are some ideas to get you started:
 
 <details> <summary></summary>
   
-[![YeoPEVA Github Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=YeoPEVA&layout=compact)](https://github-readme-stats.vercel.app/api/top-langs/?username=YeoPEVA&layout=compact)
-
-[![YeoPEVA Readme Stats](https://github-readme-stats.vercel.app/api?username=YeoPEVA&show_icons=true)](https://github-readme-stats.vercel.app/api?username=YeoPEVA&show_icons=true)
-
-[![YeoPEVA Solve.ac stats](https://github-readme-solvedac-hyp3rflow.vercel.app/api/?handle=YeoPEVA)](https://github-readme-solvedac-hyp3rflow.vercel.app/api/?handle=YeoPEVA)
-
 <a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=YeoPEVA&utm_content=farm">
 <img
   src="https://render.gitanimals.org/farms/YeoPEVA"
@@ -36,11 +30,6 @@ Here are some ideas to get you started:
 
 <br>
 <br>
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=yeopeva&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
-<br>
-<br>
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=yeopeva&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </details>
 
@@ -78,7 +67,9 @@ https://info.yeopeva.me/
 
 ## 🏆 Awards
 <details> <summary></summary>
-
+  
+- 2026, 디지털포렌식챌린지 2026 문제 풀이 부문 최우수상 (국정원장상)
+- 2026, 제3회 정보보호 교육·훈련 사이버공격·방어 시나리오 경진대회 (KISA 원장상)
 - 2025, 제 11회 디지털 범인을 찾아라 (장려상)
 - 2025, 제1회 영남권 사이버 공격 방어 대회(대학팀) (우수상)
 - 2025, 2025 대학간 침해대응/분석 경진대회- HCCC 2025 (우수상)
